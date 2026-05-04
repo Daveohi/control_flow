@@ -13,22 +13,23 @@ void main() {
     print('Invalid traffic light color');
   }
 
+  // Switch statement
 
-  // String trafficLight = 'yellow';
+  String trafficLight = 'yellow';
 
-  // switch (trafficLight) {
-  //   case 'red':
-  //     print('Stop');
-  //     break;
-  //   case 'yellow':
-  //     print('Prepare to stop or go');
-  //     break;
-  //   case 'green':
-  //     print('Go');
-  //     break;
-  //   default:
-  //     print('Invalid traffic light color');
-  // }
+  switch (trafficLight) {
+    case 'red':
+      print('Stop');
+      break;
+    case 'yellow':
+      print('Prepare to stop or go');
+      break;
+    case 'green':
+      print('Go');
+      break;
+    default:
+      print('Invalid traffic light color');
+  }
 
   // Loops
   // For loop
